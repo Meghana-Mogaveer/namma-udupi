@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: rgba(255, 255, 255, 0.8);
+  font-family: 'Georgia', serif;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: bold;
+  color: #003366;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #003366;
+  font-size: 20px;
+}
+
+.nav-links li a:hover {
+  color: #ff6600;
+}
