@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.js": "/namma-udupi/static/js/main.4106b7cb.js",
+    "static/media/food.jpg": "/namma-udupi/static/media/food.06fa839f6e9335eec4a9.jpg",
+    "static/media/home.jpg": "/namma-udupi/static/media/home.e598b10ee6a3f9175e77.jpg",
+    "static/media/places.jpg": "/namma-udupi/static/media/places.5fe06c3c408944caf128.jpg",
+    "index.html": "/namma-udupi/index.html",
+    "main.4106b7cb.js.map": "/namma-udupi/static/js/main.4106b7cb.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.4106b7cb.js"
+  ]
+}
